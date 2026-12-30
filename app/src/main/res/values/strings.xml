@@ -5,4 +5,9 @@
     <string name="buttonDiagnose">Detect</string>
     <string name="defaultImage">Default image set now...</string>
     <string name="descriptionImage">View for displaying image</string>
+    <string name="image_selected">Image selected. Tap Detect to get a diagnosis.</string>
+    <string name="image_load_failed">Could not load this image.</string>
+    <string name="diagnosis_result">%1$s\nConfidence: %2$.1f%%</string>
+    <string name="no_confident_result">No confident diagnosis found. Try a clearer plant photo.</string>
+    <string name="diagnosis_failed">Could not analyze this image.</string>
 </resources>
